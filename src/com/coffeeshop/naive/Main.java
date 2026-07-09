@@ -10,9 +10,9 @@ public class Main {
         
         OrderProcessor processor = new OrderProcessor();
         
-        // Simulating a customer ordering a Caramel Macchiato
+        // Simulating a customer ordering a Java Chip Frappe
         // Parameters: Customer Name, Coffee Item, Base Price
-        processor.processOrder("Juan Dela Cruz", "Caramel Macchiato", 150.0);
+        processor.processOrder("Juan Dela Cruz", "Java Chip Frappe", 150.0);
         
         System.out.println("\n=== Order Processing Complete ===");
     }
